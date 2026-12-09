@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Audio and Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        header { text-align: center; }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 24px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        audio, video { display: block; width: 100%; }
+        video { max-height: 500px; background-color: #111; }
+        footer { text-align: center; color: #555; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web Audio and Video</h1>
+        <p>A demonstration of HTML5 multimedia elements.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Audio: Dog Barking</h2>
+            <p>Use the audio controls to listen to the sound effect.</p>
+            <audio controls preload="metadata">
+                <source src="mixkit-dog-barking-twice-1.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Video</h2>
+            <p>Use the video controls to play, pause, or adjust the volume.</p>
+            <video controls preload="metadata" playsinline>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Design Multimedia Workshop</p>
+    </footer>
+</body>
+</html>
